@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — VFHUNTER</title>
+<meta name="description" content="VFHUNTER's privacy policy. We don't collect, transmit, sync, or sell your data — because there is no server." />
+<style>
+  :root {
+    --bg: #0D1222;
+    --surface: #1A2138;
+    --border: rgba(255,255,255,0.08);
+    --text: #E7ECF3;
+    --text-muted: #9AA3B5;
+    --accent: #6E8BFF;
+    --accent-2: #8AB4FF;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-2); }
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(13,18,34,0.78);
+    backdrop-filter: saturate(140%) blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 24px; max-width: 1100px; margin: 0 auto;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand-mark {
+    width: 28px; height: 28px; border-radius: 8px;
+    background: linear-gradient(135deg, var(--accent), #3A5BFF);
+    display: grid; place-items: center; color: #fff;
+  }
+  nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+  nav a { color: var(--text-muted); font-size: 14px; text-decoration: none; }
+  nav a:hover { color: var(--text); }
+
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+  .doc { padding: 64px 0 96px; }
+  .doc h1 { font-size: clamp(30px, 4vw, 42px); margin: 0 0 6px; letter-spacing: -0.02em; }
+  .doc .meta { color: var(--text-muted); font-size: 14px; margin-bottom: 36px; }
+  .doc h2 {
+    font-size: 20px; margin: 36px 0 10px; padding-top: 14px;
+    border-top: 1px solid var(--border);
+    letter-spacing: -0.01em;
+  }
+  .doc h2:first-of-type { border-top: 0; padding-top: 0; }
+  .doc p { margin: 0 0 14px; color: var(--text); }
+  .doc ul { padding-left: 20px; margin: 0 0 14px; color: var(--text-muted); }
+  .doc li { margin-bottom: 6px; }
+  .doc code {
+    background: var(--surface); border: 1px solid var(--border);
+    padding: 1px 6px; border-radius: 6px; font-size: 13px;
+  }
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 22px 0;
+    color: var(--text-muted);
+  }
+  .callout strong { color: var(--text); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 48px;
+    color: var(--text-muted); font-size: 13px;
+  }
+  .foot-grid {
+    display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+  }
+  .foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
+  .foot-links a { color: var(--text-muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="brand" style="text-decoration:none;color:inherit;">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3z"/></svg>
+      </span>
+      VFHUNTER
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <div class="meta">Last updated: 2026-08-18</div>
+
+    <div class="callout">
+      <strong>Short version:</strong> VFHUNTER does not collect, transmit, sync, or sell your personal data. There is no account system, no remote backend, no analytics SDK, and no advertising. Your financial information lives only on your device.
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>VFHUNTER ("the App", "we", "us") is a personal net worth tracker distributed for iOS. The App is provided as a standalone utility. For any privacy question, you can reach us at <a href="mailto:emjunkibaslerazutab@gmail.com">emjunkibaslerazutab@gmail.com</a>.</p>
+
+    <h2>2. The data the App stores on your device</h2>
+    <p>VFHUNTER stores the following files inside the iOS app sandbox (your device only — never uploaded anywhere):</p>
+    <ul>
+      <li><code>accounts.json</code> — the accounts you've added (name, kind, institution, currency, balance, notes, timestamps).</li>
+      <li><code>snapshots.json</code> — a history of daily net-worth snapshots used to render trend charts.</li>
+      <li><code>settings.json</code> — your preferences (default currency, hide-balance toggle, privacy level, chosen Stealth skin, auto-lock timer, and a SHA-256 hash of your PIN, if one is set).</li>
+      <li><code>Avatars/*.jpg</code> — JPEG images you have assigned as account avatars. The filename is referenced from <code>accounts.json</code>; the image bytes stay on disk.</li>
+    </ul>
+    <p>None of these files leave your device unless you explicitly export them via the in-app "Export Backup" action (which produces a JSON file you choose to share through the standard iOS share sheet).</p>
+
+    <h2>3. Data we do not collect</h2>
+    <p>We do not collect, store, transmit, or process:</p>
+    <ul>
+      <li>Account credentials of any kind.</li>
+      <li>Bank, brokerage, or card logins. VFHUNTER is a manual tracker — it never asks for them.</li>
+      <li>Device identifiers (IDFA, IDFV, MAC address), advertising IDs, or fingerprinting signals.</li>
+      <li>Crash reports, telemetry, analytics events, or session recordings.</li>
+      <li>Location data, contacts, calendars, or photos beyond the specific image you choose when assigning an account avatar.</li>
+    </ul>
+
+    <h2>4. Permissions the App requests</h2>
+    <p>VFHUNTER asks for the following iOS permissions, only when needed, and uses them solely for the stated purpose:</p>
+    <ul>
+      <li><b>Face ID</b> (<code>NSFaceIDUsageDescription</code>) — used only to unlock the App when Stealth Mode is enabled. The biometric data is handled by iOS and never leaves the Secure Enclave.</li>
+      <li><b>Photo Library</b> (<code>NSPhotoLibraryUsageDescription</code>) — used only when you choose a photo as the icon for one of your accounts.</li>
+      <li><b>Save to Photo Library</b> (<code>NSPhotoLibraryAddUsageDescription</code>) — used only when you choose to share an exported snapshot or backup as an image.</li>
+      <li><b>Camera</b> (<code>NSCameraUsageDescription</code>) — used only when you capture a photo to attach as an account avatar. The App never records video.</li>
+    </ul>
+
+    <h2>5. How Stealth Mode affects what is stored</h2>
+    <p>Stealth Mode is a local presentation feature only. The App offers three tiers:</p>
+    <ul>
+      <li><b>Open</b> — all values are shown normally.</li>
+      <li><b>Masked</b> — every monetary value is replaced on screen with <code>••••</code>; underlying data is untouched.</li>
+      <li><b>Stealth</b> — the App displays an innocuous decoy shell (Memos, Weather, or Focus Timer). Unlocking requires Face ID or your PIN.</li>
+    </ul>
+    <p>If you set a PIN, we store only its SHA-256 hash (hex-encoded). The raw PIN is never written to disk in any form.</p>
+
+    <h2>6. Backup and restore</h2>
+    <p>The "Export Backup" feature creates a JSON file containing your accounts, snapshots, settings, and avatar filenames (not the avatar bytes themselves). It is saved to a temporary directory and handed to the standard iOS document picker — from that point it is entirely under your control. The App does not transmit that file to us.</p>
+    <p>"Import Backup" reads a JSON file you select and replaces the on-device data with the backup's contents. We never see either side of that operation.</p>
+
+    <h2>7. Children</h2>
+    <p>VFHUNTER is not directed at children under 13. We do not knowingly collect any personal data from children, and given the App's offline architecture we have no practical means to do so.</p>
+
+    <h2>8. International transfers</h2>
+    <p>Because we do not collect personal data in the first place, no international data transfer occurs. There is nothing to transfer to a server, to a sub-processor, or to a third country.</p>
+
+    <h2>9. Your rights</h2>
+    <p>Because all data lives on your device, you can exercise every applicable right at any moment, directly from the App:</p>
+    <ul>
+      <li><b>Access / Portability</b> — use <i>Export Backup</i> in Settings.</li>
+      <li><b>Correction</b> — edit any account or setting inside the App.</li>
+      <li><b>Deletion</b> — use <i>Erase All Data</i> in Settings, or simply delete the App from your device.</li>
+    </ul>
+    <p>For any request you can't fulfill yourself, write to <a href="mailto:emjunkibaslerazutab@gmail.com">emjunkibaslerazutab@gmail.com</a>.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If we ever change this policy we will update the "Last updated" date above and, for material changes, surface a notice inside the App on the next launch.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions, complaints, or requests: <a href="mailto:emjunkibaslerazutab@gmail.com">emjunkibaslerazutab@gmail.com</a>. We respond to every message.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>© 2026 VFHUNTER. Local-first. No accounts. No tracking.</div>
+    <div class="foot-links">
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:emjunkibaslerazutab@gmail.com">emjunkibaslerazutab@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
